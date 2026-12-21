@@ -92,9 +92,8 @@ graph LR
 ## 🔌 4. 하드웨어
 
 <p align="center">
-<img width="1049" height="776" alt="하드웨어 설계" src="https://github.com/user-attachments/assets/633502b8-6cdc-4c45-8338-1dd85ddfadd1" />
+  <img src="docs/wiring_diagram.png" width="760" alt="회로 설계도">
   <br><sub>회로 설계도 (Tinkercad에는 UNO R4 WiFi가 없어 UNO 보드로 표시)</sub>
-</p>
 </p>
 
 | 부품 | 수량 | 역할 |
