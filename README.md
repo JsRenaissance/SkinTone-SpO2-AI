@@ -24,6 +24,13 @@
 
 <br>
 
+<p align="center">
+  <img src="docs/demo.gif" width="720" alt="시연 영상">
+  <br><sub>시연 영상: 앱 연결 → 피부톤 측정 → SpO2 측정 → 결과 저장 → 기록 조회 (<a href="docs/demo.mp4">고화질 영상</a>)</sub>
+</p>
+
+<br>
+
 ## 📌 목차
 1. [프로젝트 개요](#-1-프로젝트-개요)
 2. [핵심 요약](#-2-핵심-요약)
@@ -91,10 +98,12 @@ graph LR
 
 ## 🔌 4. 하드웨어
 
-<p align="center">
-  <img src="docs/wiring_diagram.png" width="760" alt="회로 설계도">
-  <br><sub>회로 설계도 (Tinkercad에는 UNO R4 WiFi가 없어 UNO 보드로 표시)</sub>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/hardware_photo.jpg" alt="실제 하드웨어"><br><sub>실제 하드웨어 구성</sub></td>
+    <td align="center" width="50%"><img src="docs/wiring_diagram.png" alt="회로 설계도"><br><sub>회로 설계도 (Tinkercad에는 UNO R4 WiFi가 없어 UNO 보드로 표시)</sub></td>
+  </tr>
+</table>
 
 | 부품 | 수량 | 역할 |
 | :--- | :---: | :--- |
@@ -102,7 +111,7 @@ graph LR
 | MAX30102 | 1 | 적색광·적외선으로 맥박과 산소포화도 원시 신호 측정 |
 | TCS34725 | 1 | 피부의 RGB 값 측정 (피부톤 판별 입력) |
 | 0.96" OLED (SSD1306) | 1 | 측정 안내와 결과 표시 |
-| 푸시버튼 / 피에조 부저 / LED | 1 / 1 / 3 | 측정 시작, 단계 안내음, 상태 표시 |
+| 푸시버튼 / 피에조 부저 / LED (노랑·초록·빨강) | 1 / 1 / 3 | 측정 시작, 단계 안내음, 상태 표시 |
 
 - 세 모듈(MAX30102, TCS34725, OLED)은 모두 I2C 통신이라 SDA·SCL 버스에 병렬로 연결했습니다.
 
