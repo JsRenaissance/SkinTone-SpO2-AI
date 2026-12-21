@@ -1,4 +1,5 @@
-hub          # Activeloop Hub (11K Hands 데이터셋 로드)
 numpy
 pandas
 scikit-learn
+pillow
+matplotlib
