@@ -36,7 +36,7 @@ int32_t spo2, heartRate;
 int8_t validSPO2, validHeartRate;
 int savedSkinTier = 0;
 
-// [피부톤 보정값] 단위: %p (근거: README 7장)
+// [피부톤 보정값] 단위: %p (근거: docs/DEVICE.md)
 // 주의: Maxim 알고리즘의 SpO2 출력과 표시값이 모두 정수라서 0.5%p 보정은 반올림 후 표시값을 바꾸지 못한다.
 //       (예: 97 - 0.5 = 96.5 → roundf → 97) 현재 표시값에 실제로 반영되는 보정은 Dark의 1.0%p뿐이다.
 const float SKIN_OFFSET_MEDIUM = 0.5;
@@ -190,7 +190,7 @@ bool measureSpO2() {
   if (validSPO2 == 1 && spo2 > 70 && spo2 <= 100) {
     float finalSpO2 = (float)spo2;
     
-    // 피부톤 보정 (근거: README 7장 참고)
+    // 피부톤 보정 (근거: docs/DEVICE.md)
     // 광학식 산소포화도계는 어두운 피부톤에서 SpO2를 실제보다 높게 표시하는 경향이 보고되어 있으므로 보정값을 뺀다.
     // Dark: Fawzy et al.(2023)에서 흑인 환자의 보정 평균 과대추정 0.93%p를 반올림한 1.0%p
     //       (연구의 집단 구분은 자기 보고 인종이며, 이를 피부톤 단계의 대리 지표로 사용한 설계 가정)

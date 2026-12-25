@@ -1,5 +1,5 @@
 name: frontend
-description: "A new Flutter project."
+description: "SkinTone-SpO2 모바일 앱"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -30,11 +30,14 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
+  http: ^1.1.0
+  flutter_secure_storage: ^9.0.0
   cupertino_icons: ^1.0.8
-
+  fl_chart: ^0.70.0
+  flutter_blue_plus: ^1.31.0
+  permission_handler: ^11.0.0
+  pdf: ^3.11.0          # PDF 문서 생성 라이브러리
+  printing: ^5.12.0     # 만들어진 PDF를 미리보고/저장/공유하는 라이브러리
 dev_dependencies:
   flutter_test:
     sdk: flutter
