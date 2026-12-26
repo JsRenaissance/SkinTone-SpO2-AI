@@ -1,0 +1,29 @@
+key,value,unit,type,note,source
+exchange_rate,1450,원/달러,가정,발주 시점 환율로 갱신 필요,
+price,149,달러,가정,FDA 허가 제품(150~300달러)보다 조금 낮게,
+units_ordered_for,1000,대,가정,부품 단가의 기준 수량,
+spare_rate,0.05,비율,가정,불량·예비분,
+sensor_spo2,6.85,달러,조사,MAX30102 1000개 기준 제조사 공시 가격,https://www.analog.com/en/products/max30102.html
+sensor_color,0.5873,달러,조사,VEML3328 1000개 기준,https://www.lcsc.com/product-detail/C509073.html
+ble_chip,1.1899,달러,조사,ESP32-C3 1000개 기준,https://www.lcsc.com/product-detail/Microcontrollers-MCU-MPU-SOC_Espressif-Systems-ESP32-C3_C2838500.html?s_z=n_esp32c2
+display,1.29,달러,조사,0.96인치 OLED,https://electropeak.com/0-96-inch-i2c-oled-display-module-ssd1306
+other_parts,3000,원,가정,기판·배터리·기타 부품,
+case_molding,800,원,가정,케이스 사출,
+assembly,3000,원,가정,조립·검사,
+packaging,1000,원,가정,포장,
+referral_fee,0.15,비율,조사,아마존 건강용품(10달러 초과),https://www.marketplaceofficer.com/blog/amazon-seller-fees
+fulfillment,3.83985,달러,조사,"아마존 출고·배송 3.71달러 × 유류할증 1.035",https://www.atomixlogistics.com/blog/fba-fees-calculator-guide
+ads,12,달러,가정,1대 판매당 광고비,
+return_rate,0.05,비율,가정,반품·A/S (판매가 기준),
+freight,2,달러,가정,1대당 국제 운송비,
+tariff,0.125,비율,조사,2026년 12월 한국산 기준. 인상안 제안됨,https://importtariffcalculator.com/country/south-korea/
+dev_pcb,4500000,원,조사,무선 기기 4층 기판 설계 300만~600만 원의 중간,https://k-rnd.com/pcb-design-cost/
+dev_firmware,0,원,가정,직접 개발 (본인 인건비 제외),
+dev_case,5000000,원,조사,소형 기기 케이스 설계 300만~1000만 원 범위 안에서,https://k-rnd.com/mechanical-design-cost/
+dev_mold,10000000,원,조사,사출 금형 600만~5000만 원 범위 안에서 단순 구조,https://glucklab.com/notes/geo200-111-tooling-amortization-cashflow-working-capital-hardware/
+dev_prototype,1500000,원,가정,시제품 제작,
+dev_misc,1500000,원,가정,포장 디자인·상세페이지·보험,
+fcc,5000000,원,가정,미국 전파 인증,
+fda_review,7163,달러,조사,510(k) 2027 회계연도 소기업 요금,https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees
+fda_registration,13785,달러,조사,연간 시설 등록비 1년치,https://healthwrighttechnologies.com/fda-510k-device-information/
+fda_testing,111500,달러,조사,일반인용 측정기 예상치 6.3만~16만 달러의 중간,https://pathway.coveqms.com/example.pdf
