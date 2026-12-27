@@ -1,0 +1,30 @@
+﻿key,value,unit,type,note,source
+exchange_rate,1320,원/달러,자료,2027년 연평균 전망. 연평균을 제시한 4개 기관(iM증권 1280·한국투자증권 1320·KB국민은행 1320·하나증권 1358)의 평균 1319.5원을 반올림,https://www.theconnectmoney.com/ko-kr/articles/4841
+price,149,달러,자료,FDA 허가 제품 중 낮은 가격대인 Nonin TruO2(150~180달러)에 맞춤,https://homechroma.com/best-pulse-oximeter-for-home-use/
+units_ordered_for,1000,대,가정,첫 발주 수량. 부품 단가가 공개된 1000개 구간에 맞춤,
+spare_rate,0.10,비율,자료,양산 초기 불량률은 10% 이상일 수 있다는 자료의 최솟값,https://makezine.com/article/digital-fabrication/3d-printing-workshop/cost-manufacture-new-electronic-hardware-product/
+sensor_spo2,6.85,달러,자료,MAX30102 1000개 기준 제조사 공시 가격,https://www.analog.com/en/products/max30102.html
+sensor_color,0.5873,달러,자료,VEML3328 1000개 기준,https://www.lcsc.com/product-detail/C509073.html
+ble_chip,1.1899,달러,자료,ESP32-C3 1000개 기준,https://www.lcsc.com/product-detail/Microcontrollers-MCU-MPU-SOC_Espressif-Systems-ESP32-C3_C2838500.html?s_z=n_esp32c2
+display,1.29,달러,자료,0.96인치 OLED,https://electropeak.com/0-96-inch-i2c-oled-display-module-ssd1306
+other_parts,3000,원,가정,기판·배터리·기타 부품,
+case_molding,800,원,가정,케이스 사출,
+assembly,3000,원,가정,조립·검사,
+packaging,1000,원,가정,포장,
+referral_fee,0.15,비율,자료,아마존 건강용품(10달러 초과),https://www.marketplaceofficer.com/blog/amazon-seller-fees
+fulfillment,3.83985,달러,자료,"아마존 출고·배송 3.71달러 × 유류할증 1.035",https://www.atomixlogistics.com/blog/fba-fees-calculator-guide
+ads_rate,0.114,비율,자료,판매가 대비. 아마존 미국 건강용품 판매 계정의 총매출 대비 광고비,https://eva.guru/research/state-of-amazon-ads-1m-20m-brands-2026/
+return_rate,0.10,비율,자료,판매가 대비. 소비자 전자제품의 온라인 반품률. 반품된 제품은 다시 팔지 못한다고 봄,https://www.bigcommerce.com/articles/ecommerce/returns
+freight,2,달러,가정,1대당 국제 운송비,
+tariff,0.125,비율,자료,한국산 총 관세율 (2026년 7월 24일부터). 인상안 제안됨,https://importtariffcalculator.com/country/south-korea/
+dev_pcb,4500000,원,자료,무선 기기 4층 기판 설계 300만~600만 원의 중간,https://k-rnd.com/pcb-design-cost/
+dev_firmware,0,원,가정,직접 개발 (본인 인건비 제외),
+dev_case,5000000,원,자료,소형 기기 케이스 설계 300만~1000만 원 범위 안에서 선택,https://k-rnd.com/mechanical-design-cost/
+dev_mold,10000000,원,자료,사출 금형 600만~5000만 원 범위 안에서 단순 구조로 선택,https://glucklab.com/notes/geo200-111-tooling-amortization-cashflow-working-capital-hardware/
+dev_prototype,1500000,원,가정,시제품 제작,
+dev_misc,1500000,원,가정,포장 디자인·상세페이지·보험,
+fcc,9950,달러,자료,인증받은 모듈이 아닌 칩을 쓰므로 블루투스 송신기 인증 7900~12000달러의 중간,https://compliancetesting.com/fcc-certification-faqs/fcc-certification-cost/
+fda_review,7163,달러,자료,510(k) 2027 회계연도 소기업 요금,https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees
+fda_registration,13785,달러,자료,2027 회계연도 연간 시설 등록비 1년치,https://www.registrarcorp.com/blog/medical-devices/medical-device-registration/fda-medical-device-user-fees-fy-2027/
+fda_testing,100000,달러,자료,전기 안전·생체적합성 등 시험비의 평균. 범위 6.3만~16만 달러. 소프트웨어가 만든 초안 보고서의 추정치(견적 아님),https://pathway.coveqms.com/example.pdf
+fda_clinical,250000,달러,자료,사람 대상 정확도 시험. 25만~250만 달러의 최솟값. 소프트웨어가 만든 초안 보고서의 추정치(견적 아님),https://pathway.coveqms.com/example.pdf

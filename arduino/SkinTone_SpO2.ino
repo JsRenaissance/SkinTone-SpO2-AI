@@ -27,7 +27,7 @@ BLEIntCharacteristic spo2Char("2A5F", BLERead | BLENotify); // SpO2 특성
 BLEIntCharacteristic bpmChar("2A37", BLERead | BLENotify); // BPM 특성
 BLEIntCharacteristic tierChar("2A19", BLERead | BLENotify); // 피부톤 특성
 
-// ⭐ [새로 추가됨] 앱에서 측정 시작 명령을 받을 쓰기 전용 특성 (UUID: FFF1)
+// 앱에서 측정 시작 명령을 받을 쓰기 전용 특성 (UUID: FFF1)
 BLEByteCharacteristic commandChar("FFF1", BLEWrite);
 
 // [전역 데이터]
@@ -63,7 +63,7 @@ void setup() {
     oximeterService.addCharacteristic(bpmChar);
     oximeterService.addCharacteristic(tierChar);
     
-    // ⭐ [새로 추가됨] 서비스에 명령 수신용 특성 추가
+    // 서비스에 명령 수신용 특성 추가
     oximeterService.addCharacteristic(commandChar);
     
     BLE.addService(oximeterService);
@@ -77,13 +77,13 @@ void setup() {
 void loop() {
   BLE.poll(); // 블루투스 연결 이벤트 확인
 
-  // 1. 기존 기기 자체의 물리 버튼 로직
+  // 1. 기기 버튼으로 측정 시작
   if (digitalRead(BUTTON_PIN) == LOW) {
     delay(300);
     startAdvancedMeasure();
   }
 
-  // ⭐ 2. [새로 추가됨] 스마트폰 앱(Flutter)에서 블루투스로 보낸 측정 시작 명령 수신
+  // 2. 스마트폰 앱(Flutter)에서 블루투스로 보낸 측정 시작 명령 수신
   if (commandChar.written()) {
     if (commandChar.value() == 1) { // 앱에서 숫자 1을 보냈다면
       Serial.println("앱에서 측정 시작 명령 수신 완료!");
@@ -136,7 +136,7 @@ void startAdvancedMeasure() {
   }
 }
 
-// 오리지널 실전용 피부톤 측정 로직
+// 피부톤 측정
 bool measureSkinTone() {
   uint16_t r, g, b, c;
   tcs.getRawData(&r, &g, &b, &c);
@@ -150,7 +150,7 @@ bool measureSkinTone() {
   return true;
 }
 
-// 오리지널 실전용 산소포화도 알고리즘 로직
+// 산소포화도 측정과 피부톤 보정
 bool measureSpO2() {
   particleSensor.check();
   particleSensor.clearFIFO(); 
